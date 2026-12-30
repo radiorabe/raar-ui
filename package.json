@@ -48,7 +48,7 @@
     "@types/node": "^26.6.3",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.77.0",
-    "angular-eslint": "^22.8.0",
+    "angular-eslint": "^22.9.0",
     "cypress": "^16.6.0",
     "eslint": "^10.17.0",
     "http-server": "^14.1.1",
